@@ -122,6 +122,8 @@ function Login() {
           />
           
           <h1>Log In</h1>
+
+          <p>Sign in to access AMIANAN-CADP L.E.N.S.</p>
         </div>
 
         <form onSubmit={handleSubmit}>
