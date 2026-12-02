@@ -121,7 +121,7 @@ function Login() {
             className="auth-logo"
           />
           
-          <p>Log In</p>
+          <h1>Log In</h1>
         </div>
 
         <form onSubmit={handleSubmit}>
