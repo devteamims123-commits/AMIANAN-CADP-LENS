@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { supabase } from "../../services/supabase";
+import amiananLogo from "../../assets/amianan-logo.png";
+import "./AuthLogo.css";
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
 
@@ -113,6 +115,12 @@ function Login() {
     <main className="login-page">
       <div className="login-card">
         <div className="login-heading">
+          <img
+            src={amiananLogo}
+            alt="AMIANAN-CADP Logo"
+            className="auth-logo"
+          />
+          
           <h1>AMIANAN-CADP L.E.N.S.</h1>
           <p>STAFF PORTAL</p>
         </div>

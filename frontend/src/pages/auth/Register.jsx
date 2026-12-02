@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { supabase } from "../../services/supabase";
+import amiananLogo from "../../assets/amianan-logo.png";
+import "./AuthLogo.css";
 
 function Register() {
 
@@ -119,6 +121,12 @@ function Register() {
       <div className="auth-card auth-card-large">
         <div className="auth-brand">
           <div>
+            <img
+              src={amiananLogo}
+              alt="AMIANAN-CADP Logo"
+              className="auth-logo"
+            />
+            
             <h1>Create Account</h1>
             <p>Register for AMIANAN-CADP L.E.N.S.</p>
           </div>

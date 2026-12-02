@@ -1,0 +1,14 @@
+/* Shared authentication logo */
+.auth-logo {
+  display: block;
+  width: 110px;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  margin: 0 auto 18px;
+}
+.login-heading, .auth-brand { text-align: center; }
+.auth-brand { display: flex; justify-content: center; align-items: center; flex-direction: column; }
+@media (max-width: 480px) {
+  .auth-logo { width: 90px; margin-bottom: 14px; }
+}
