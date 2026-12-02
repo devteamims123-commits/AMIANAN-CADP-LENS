@@ -1,4 +1,7 @@
-/* Shared authentication logo */
+/* =========================================
+   SHARED AUTHENTICATION LOGO
+========================================= */
+
 .auth-logo {
   display: block;
   width: 110px;
@@ -7,8 +10,23 @@
   object-fit: contain;
   margin: 0 auto 18px;
 }
-.login-heading, .auth-brand { text-align: center; }
-.auth-brand { display: flex; justify-content: center; align-items: center; flex-direction: column; }
+
+.login-heading,
+.auth-brand {
+  text-align: center;
+}
+
+.auth-brand {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* Mobile responsiveness */
 @media (max-width: 480px) {
-  .auth-logo { width: 90px; margin-bottom: 14px; }
+  .auth-logo {
+    width: 90px;
+    margin-bottom: 14px;
+  }
 }
