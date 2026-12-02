@@ -121,8 +121,7 @@ function Login() {
             className="auth-logo"
           />
           
-          <h1>AMIANAN-CADP L.E.N.S.</h1>
-          <p>STAFF PORTAL</p>
+          <p>Log In</p>
         </div>
 
         <form onSubmit={handleSubmit}>
